@@ -1,0 +1,30 @@
+<div class="row">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-body">
+                <form [formGroup]="usersForm" (ngSubmit)="onUserFormSubmit()">
+                    <div class="form-group">
+                        <label for="fullname">Fullname</label>
+                        <input type="text" class="form-control" id="fullname" formControlName="fullname">
+                    </div>
+                    <div class="form-group">
+                        <label for="userRole">User Role </label>
+                        <select id="userRole" class="form-control" formControlName="userRole">
+                            <option value="Admin">Admin</option>
+                            <option value="Super Admin">Super Admin</option>
+                            <option value="Candidate">Candidate</option>
+                        </select>
+                    </div>
+
+                    <div class="text-right">
+                        <button class="btn btn-outline-info" *ngIf="!isInEditMode">Add User</button>
+                        <button class="btn btn-outline-info" *ngIf="isInEditMode"
+                        type="button"
+                        (click)="onUpdateHandler()"
+                        >Update User</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

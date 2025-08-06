@@ -1,0 +1,21 @@
+<div class="row">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h1>{{prodObj.prodName}}</h1>
+            </div>
+            <div class="card-body">
+                <strong>Product Status :</strong> {{prodObj.prodStatus}}
+            </div>
+            <div class="card-footer">
+                <button class="btn btn-sm btn-primary"
+                routerLink="edit"
+                [queryParamsHandling]="'preserve'"
+                >Edit</button>
+                <button class="btn btn-sm btn-danger ml-3"
+                (click)="removeProduct()"
+                >Remove</button>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,21 @@
+<div class="row">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h1>{{userObj.fullname}}</h1>
+            </div>
+            <div class="card-body">
+                <p><strong>User Role : </strong>{{userObj.userRole}}</p>
+                <p><strong>User Id : </strong>{{userObj.userId}}</p>
+                <div class="d-flex justify-content-between">
+                    <button class="btn btn-primary"
+                    routerLink="edit"
+                    >Edit</button>
+                    <button class="btn btn-danger"
+                    (click)="removeUser()"
+                    >Remove</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
